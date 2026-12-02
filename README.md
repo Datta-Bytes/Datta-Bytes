@@ -1,6 +1,6 @@
 ## Hi there, Datta-Bytes here
 
-Automation and software development engineer working on computer networking products.
+Software development engineer working on the automation, testing, security and operations of computer networking products.
 
 - **Networking:** SDN / SD-WAN, network operations, network monitoring and topology discovery
 - **Automation:** test automation for network product releases, incident and ticketing automation
