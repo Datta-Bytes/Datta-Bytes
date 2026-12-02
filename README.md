@@ -24,3 +24,5 @@ Software development engineer working on the automation, testing, security and o
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Background:** B.Tech in Electronics & Communication Engineering
+
+**Experience:** Software Development Engineer I, working in industry since 2025
